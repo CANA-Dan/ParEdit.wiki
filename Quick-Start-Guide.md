@@ -14,4 +14,10 @@ once you have your custom songs location correct, your maps (if you have any) sh
 
 ## Settings Setup
 
-Each setting has a tool tip, so if you ever get confused you can use this wiki page to get a better grasp on them
+Each setting has a tool tip, so if you ever get confused you can use this [wiki page](https://github.com/therandomuser/ParEdit/wiki/Settings-Guide) to get a better grasp on them.
+
+that being said, a quick run down of the most important ones are
+
+**Editor Scale** should be set depending on if you are planning on mapping a high or low BPM song. High BPM songs get high editor scales (1200+), while low BPM songs get low editor scales (500-700).
+
+**Use Low Frequency Mode** should be turned off if you want to view all the frequencies, but you can turn it on if you want to view the low frequency sounds of the song really well (like kicks, toms, and snares, ect). make sure to crank the spectrogram bins to 512+ when you do this.
