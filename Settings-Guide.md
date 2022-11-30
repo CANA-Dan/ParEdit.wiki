@@ -18,6 +18,9 @@ This allows you to get better clarity with a reasonably low cost to your GPU.
 ## Render Scale
 This directly brute forces more pixels to be rendered. This can be a major help with clarity but can majorly hurt performance. This setting is also GPU agnostic. This means that you may be able to use this instead of Anti Aliasing if your GPU isnt handling it well.
 
+## VSync
+When enabled, this setting will configure the editor to match your monitors refresh rate. Its extremely handy if you are getting tons of tearing or want to minimize CPU load.
+
 # Editor Settings
 
 ## Prettyify Json
