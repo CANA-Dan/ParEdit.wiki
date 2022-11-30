@@ -56,16 +56,49 @@ Allows you to chose what things the "hover and delete" button deletes (default i
 This should be set as loud as you can *comfortably* go. The higher the volume, the easier it will be to hear subtle sounds (like the quiet *tink* of a ride for example).
 
 ## Song Speed
-is EXTREMELY useful for hearing higher pitched sounds if you have trouble with hearing, or are listening to a quick and complex section in a song. Because song speed also changes pitch, stuff thats inaudible at the high end will suddenly become clear to the user, and it give the user more time to decided on the type of instrument they are hearing in a cluttered and complex drum section. **Hot keys are - and + near the backspace on your keyboard.**
+is EXTREMELY useful for hearing higher pitched sounds if you have trouble with hearing, or are listening to a quick and complex section in a song. Because song speed also changes pitch, stuff that's inaudible at the high end will suddenly become clear to the user, and it give the user more time to decided on the type of instrument they are hearing in a cluttered and complex drum section. **Hot keys are - and + near the backspace on your keyboard.**
+
+## Per Track Control
+This wont be available to you in the main menu, but in editor all song will be listed. Mute will turn off that particualr song. Solo will mute all songs except the soloed one. The slider on the right changes the volume of that track. Make sure to not put your volume too high or else it can cause clipping
+
+# Spectrogram (Waveform)
+Selected from the audio visualizer drop down, this is an extremely quick and light weight type of audio visualizer. Its also extremely time accurate, allowing you to get more accurate than the spectrogram in most cases. This comes at the cost of a complete lack of frequency detail however.
+
+## Threading Count
+Controls how many threads are used for the spectrogram. Its generally recommended to use half your total system threads. This means if you have 8 threads, its best to set this to 4. This is true until you set the Volume Granularity and Sampling Detail high enough where single threading performance comes into play, in which case you may need to go much less then your total threads (if you have 8 threads total, you may need to set this to 3 or even 2, depending on settings).
+
+## Volume granularity
+This controls how many different "volume" levels the waveform can use. This is essentially bit depth. This can be set can be set reasonably low and still look decent. There's current a Bottleneck with texture generation, and high quality waveforms are extremely taxing to generate. Its best to set this as low as you can while still being decent quality. 96 is a decent balance of quality and performance hit.
+
+## Sampling Detail
+This affects how often the song is sampled (and therefor, how detailed it is on the time axis). Like volume granularity, there's a bottleneck with texture generation currently, so this should be set as low as you can while still looking quality.
+
+# Spectrogram (Spectrogram)
+Selected from the audio visualizer drop down, this is visualizer is recommended to be used in nearly all situations. This is a slower to generate and heavier type of audio visualizer compared to the waveform however so its not enabled by default. It allows for a high amount of customization however, and in situations where frequency information is important, this is recommended to use.
+
+## Threading Count
+Controls how many threads are used for the spectrogram. Its generally recommended to use 2 less than your total system threads. This means if you have 8 threads, its best to set this to 6. This is true until you set the Bins and Samples high enough where single threading performance comes into play, in which case you may need to go much less then your total threads.
+
+## Spectrogram Mesh
+most of the time Low quality will be surprisingly alright to use, but you can go higher quality if you want your spectrogram to be more detailed when you have a high amount of samples.
+
+## Sharpness
+This can also be called sensitivity. This value is based on exponents, so a value of 2 will push high sound spikes to appear *much* louder, while a value of 0.5 will bring everything more flat.
+
+## Brightness
+This works in conjunction with sharpness to allow you to have more control over how the spectrogram is represented. Tweaking these two settings can make quiet or loud sounds much better represented, without making the brightness on the peaks clip into oblivion.
+
+## Width
+Purely cosmetic, but useful for if you have large amounts of spectrogram tracks.
 
 ## Spectrogram Height
-allows you to get better control over how you want your spectrogram to look. very loud songs can have a very tall spectrogram and this can help bring it back under control. Values of around 5-7 are reccommended and will work in 90% of use cases). In the future, color control will come as well, but its currently a very large (and complex) control struct that i want to simply before adding it as a setting.
+This allows you to get better control over how you want your spectrogram to look. Very loud songs can have a very tall spectrogram and this can help bring it back under control. Values of around 5-7 are recommended and will work in 90% of use cases.
 
-## Use Low Frequency Mode Toggle and Values
-ad very useful for complex drum sections as it gives you a *very* close up of low frequency's (like kicks, toms and snares). The drop down box to the right allows you to select how many frequencies you want to view at once. If you use this mode, its very important to set your Frequency Bins to 512+ or else it will look pretty messy. Values of 1378 or 2756 are reccommended.
+## Frequency Range
+This setting allows you to modify what range of the spectrogram you want to actually be included in the texture. Very useful if you want to grab just the first 5000 hz as it can give you a *very* close up of low frequency's (like kicks, toms and snares). If you use this setting, its very important to set your Frequency Bins appropriately; if you want to look at low frequencies, set you bins higher. If you want to look at high frequencies, set your frequency bins lower.
 
 ## Spectrogram Bins
-is a unique setting as it goes into the math of the spectrogram a bit. The higher the value you set, the higher the frequency detail you'll have but the lower the *time* detail you'll have. Because of the way the spectrogram calculates, the amount of samples you give it directly translates to the amount of frequencies you'll have, and the spectrogram must use all the samples given to it to calculate correctly. 1024 samples means the spectrogram will be averaging the values of the next 50ms of audio, so you can imagine that it will looks might a blurry mess if you crank this too high. There are ways of mitigating this, and in the future I plan to add them, but for now reccommended values are 128 to 512, as this gives a good balance of both time and frequency detail.
+This is a unique setting as it goes into the math of the spectrogram a bit. The higher the value you set, the higher the frequency detail you'll have but the lower the ***time**** detail you'll have. Because of the way the spectrogram calculates, the amount of samples you give it directly translates to the amount of frequencies you'll have, and the spectrogram must use all the samples given to it to calculate correctly. 512 samples means the spectrogram will be averaging the values of the next 25ms of audio, so you can imagine that it might look blurry if you crank this too high. There are ways of mitigating this, and in the future I plan to add them, but for now recommended values are 128 or 256, as this gives a good balance of both time and frequency detail.
 
 ## Spectrogram Samples
-is set depending on how many times you wish to sample the spectrogram audio. Its reccommended to set this based using the Spectrogram Bins as reference. Use 512 Spectrogram Bins as a reference point, then set this opposite the value you set Spectrogram Bins. 256 Spectrogram Bins means 1024 Spectrogram Samples, 512 Spectrogram Bins means 512 Spectrogram Samples, 1024 Spectrogram Bins means 256 Spectrogram Samples...
+This is set depending on how many times you wish to sample the spectrogram audio. Its recommended to set this based using the Spectrogram Bins as reference. Use 512 Spectrogram Bins as a reference point, then set this opposite the value you set Spectrogram Bins. 256 Spectrogram Bins means 512 Spectrogram Samples, 512 Spectrogram Bins means 256 Spectrogram Samples, 1024 Spectrogram Bins means 128 Spectrogram Samples...
