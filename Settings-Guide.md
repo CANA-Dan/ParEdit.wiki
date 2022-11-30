@@ -77,7 +77,7 @@ This controls how many different "volume" levels the waveform can use. This is e
 This affects how often the song is sampled (and therefor, how detailed it is on the time axis). Like volume granularity, there's a bottleneck with texture generation currently, so this should be set as low as you can while still looking quality.
 
 # Spectrogram (Spectrogram)
-Selected from the audio visualizer drop down, this is visualizer is recommended to be used in nearly all situations. This is a slower to generate and heavier type of audio visualizer compared to the waveform however so its not enabled by default. It allows for a high amount of customization however, and in situations where frequency information is important, this is recommended to use.
+Selected from the audio visualizer drop down, this is visualizer is recommended to be used in nearly all situations. This is a slower and heaver to generate and compared to the waveform, so its not enabled by default. It allows for a high amount of customization however, and in situations where frequency information is important, this is recommended to use.
 
 ## Threading Count
 Controls how many threads are used for the spectrogram. Its generally recommended to use 2 less than your total system threads. This means if you have 8 threads, its best to set this to 6. This is true until you set the Bins and Samples high enough where single threading performance comes into play, in which case you may need to go much less then your total threads.
