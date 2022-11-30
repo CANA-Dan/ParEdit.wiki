@@ -94,8 +94,8 @@ This works in conjunction with sharpness to allow you to have more control over 
 ## Width
 Purely cosmetic, but useful for if you have large amounts of spectrogram tracks.
 
-## Spectrogram Height
-This allows you to get better control over how you want your spectrogram to look. Very loud songs can have a very tall spectrogram and this can help bring it back under control. Values of around 5-7 are recommended and will work in 90% of use cases.
+## Height
+This allows you to get better control over how you want your spectrogram to look. Very loud songs can have a very tall spectrogram and this can help bring it back under control. Values of around 5-7 are recommended and will work in 90% of situations.
 
 ## Frequency Range
 This setting allows you to modify what range of the spectrogram you want to actually be included in the texture. Very useful if you want to grab just the first 5000 hz as it can give you a *very* close up of low frequency's (like kicks, toms and snares). If you use this setting, its very important to set your Frequency Bins appropriately; if you want to look at low frequencies, set you bins higher. If you want to look at high frequencies, set your frequency bins lower.
