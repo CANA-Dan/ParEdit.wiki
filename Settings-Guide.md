@@ -55,6 +55,18 @@ Allows you to chose what things the "hover and delete" button deletes (default i
 
 # Audio
 
+## Threading Count
+This allows you specify how many threads you want the audio loading to use. Some maps can have upwards of 10 tracks, which can be slow to load in single threaded.
+
+## Midi Device
+This allows you specify what midi device you are sending midi to. Use a program like loop midi to act as an intermediary for a DAW or Paradiddle.
+
+## Midi Channel
+Allows you specify what channel you are talking to. Best to leave at 1.
+
+## Midi Velocity Multiplier
+This allows you to bring down the perceived volume of the midi being sent to a DAW or paradiddle, making it easier to hear quieter sounds if thats needed. Best to keep it at 1 as often as possible.
+
 ## Volume
 This should be set as loud as you can *comfortably* go. The higher the volume, the easier it will be to hear subtle sounds (like the quiet *tink* of a ride for example).
 
@@ -83,7 +95,13 @@ Selected from the audio visualizer drop down, this is visualizer is recommended 
 Controls how many threads are used for the spectrogram. Its generally recommended to use 2 less than your total system threads. This means if you have 8 threads, its best to set this to 6. This is true until you set the Bins and Samples high enough where single threading performance comes into play, in which case you may need to go much less then your total threads.
 
 ## Spectrogram Mesh
-most of the time Low quality will be surprisingly alright to use, but you can go higher quality if you want your spectrogram to be more detailed when you have a high amount of samples.
+Most of the time Low quality will be surprisingly alright to use, but you can go higher quality if you want your spectrogram to be more detailed when you have a high amount of samples.
+
+## Spectrogram Texture
+Allows you to separate the left and right channels so you have a texture for each, leave them combined (how it was pre v0.10.12), or separate them but keep them on a single texture
+
+## High Frequency Boost
+Allows you to emphasize (or de-emphasize) the high frequencies. Works similarly to Sharpness, but for high frequency values only.
 
 ## Sharpness
 This can also be called sensitivity. This value is based on exponents, so a value of 2 will push high sound spikes to appear *much* louder, while a value of 0.5 will bring everything more flat.
