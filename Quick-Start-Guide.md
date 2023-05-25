@@ -19,31 +19,6 @@ Once you have your location correct, in the top above the list of your songs the
 
 You can favorite a map by clicking the gray star in the top left of the album cover panel, it will turn yellow and on a refresh it will show at the top. 
 
-## Settings Setup
-
-Each setting has a tool tip so you can use those as reference, but if you ever need more detail you can use this [wiki page](https://github.com/therandomuser/ParEdit/wiki/Settings-Guide) to get a better grasp on them.
-
-here are the few most important ones to note when first starting up however.
-
-**Editor->Editor Scale** should be set depending on if you are planning on mapping a high or low BPM song. High BPM songs get high editor scales (1200+), while low BPM songs get low editor scales (500-700).
-
-**Spectrogram->Threading count** should be set to how many threads you have minus 2. This means if you have 8 threads, set this to no more than 6. If you intend to generate really high quality spectrograms or wave forms, you will very likely need to lower this value.
-
-You can find how many threads your CPU has in task manager in the performance tab.
-
-<img src="https://user-images.githubusercontent.com/24213630/204712752-b9f618a6-1242-4b6a-85f4-b85d48ef0090.png" width=30%>
-
-
-**Spectrogram->Audio Visualizer Type** there are two options (other than off).
-
-+ Waveform is very quick to generate, _especially_ if you are a dual or quad core CPU. Because this mode is so quick to generate, you will need to turn down your Threading count as there is currently an unavoidable bottleneck that will cause stuttering in the code.
-
-+ Spectrogram is much slower to generate that the waveform, but it allows you to get alot more information out of your audio. its the recommended setting to use if your system can run it. its off by default because i cant be sure that systems will be able to comfortably run it.
-
-**Spectrogram->Logarithm** will only be available if you are using a spectrogram, and allows you to dial in what area of the spectrogram you want to look at. setting it to a higher value (like 2 or 3) will expand the lower frequencies, making them easier to see. Low values does the opposite. Make sure to set your spectrogram bins appropriately when you do this. A high Logarithm should be matched with a high bin value, and a low logarithm should be matched with a low bin value.
-
-Once you have taken a look at those settings, you can take a quick look at the rest and then move on to the next step! One thing to take note of before you move on is the customization tab where you are able to customize how the editor looks.
-
 ## Setting up your Meta Data
 
 Enter the file name of level you want to create, then click Create Level. The Create Level Button will be red and disabled unless you input some text.
