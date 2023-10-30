@@ -1,6 +1,7 @@
 ## Download and Installation.
 
-Go to [Releases](https://github.com/therandomuser/ParEdit/releases) and download the latest release of the editor. Move it from your download location to somewhere you wont forget and unzip it.
+[Click Here](https://github.com/therandomuser/ParEdit/releases) to go to the latest stable release Release or,  
+[Click Here](https://github.com/CANA-Dan/ParEdit/archive/refs/heads/Beta.zip) to download the latest beta release of the editor. Once you've downloaded the file, move it to somewhere you wont forget and unzip it.
 
 ## Initial Startup
 
@@ -23,9 +24,11 @@ You can favorite a map by clicking the gray star in the top left of the album co
 
 Enter the file name of level you want to create, then click Create Level.
 
-<img src="https://user-images.githubusercontent.com/24213630/171762326-0287c1f7-e45b-4a09-95dd-6c03e8ce6347.png" width=50%>
+<img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/e7871dd6-62b6-4b63-9eb1-12e43bc33929" width=50%>
 
-Once you level is created, click Edit.
+Search for your level if you cant find it, then click edit.
+
+<img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/398711b0-0c77-447e-a395-4c72a11688f5" width=50%>
 
 You are now in the Metadata Edit Page. This place allows you to change all the Metadata in a map, allowing you to setup how the player sees the map when they click on it.
 
@@ -33,7 +36,7 @@ You are now in the Metadata Edit Page. This place allows you to change all the M
 
 Once you click "Create" on any 4 of those, the button text should turn green and should say ‘Edit (difficulty)’. Now this is where you can add all of the Metadata for your actual song.
 
-<img src="https://user-images.githubusercontent.com/24213630/204714771-604e5f76-c652-4d51-938e-ff376e78228c.png" width=25%>
+<img src="https://user-images.githubusercontent.com/24213630/204714771-604e5f76-c652-4d51-938e-ff376e78228c.png" width=35%>
 
 For now, to keep it simple, put the song name and artist name in their respective locations.
 
@@ -43,7 +46,7 @@ For song and drum tracks tracks, you can either create a separated audio track u
 
 **2)** Once you have all the Metadata set up, the last thing to do before you can start creating your chart is set up your drum-kit.
 
-<img src="https://user-images.githubusercontent.com/24213630/204717709-6a08d17c-c487-46c7-8cd3-431ff490c0d1.png" width=25%>
+<img src="https://user-images.githubusercontent.com/24213630/204717709-6a08d17c-c487-46c7-8cd3-431ff490c0d1.png" width=35%>
 
 The recommended way to do this is to create a kit in game and then import it into the editor. All of your drum sets will be in ‘Documents/Paradiddle/DrumLayouts’.
 
