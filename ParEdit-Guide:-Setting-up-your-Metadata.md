@@ -48,7 +48,8 @@ Another thing to keep in mind with stemroller is it will **tear your audio to sh
 This this is where your cymbals are in the mix, and it can make them sound mushy. The main benefit of using Stemroller is the drum track for the spectrogram, or audio reference when charting.
 Stemrolled audio can be used as a final release for all the cool effects the game provides when you miss a note, but be warned that someone with a good pair of cans can probably hear the mushy and lacking top end.
 
-Like the audio file, all the tracks you want to use in your project need to be in the level folder. You can use Flac, Wav, Mp3, and Ogg as your mapping formats. Flac (or even better, Wav) is generally recommended for mapping, and a vl8 or lv9 Ogg is generally recommended for map release.
+Like the audio file, all the tracks you want to use in your project need to be in the level folder. They should also have a full second of silence or unmappable sounds before the first drum beat. This prevents "Hot Starts", allowing the player to get ready before being thrown into the map. you can use a free program like [Audacity](https://www.audacityteam.org/) to quickly edit your audio file.
+most formats are usable in ParEdit and Paradiddle; you can use Flac, Wav, Mp3, and Ogg as your mapping formats. Flac (or even better, Wav) is generally recommended for mapping, and a LV8 or LV9 Ogg is generally recommended for map release.
 
 ***Preview File*** should be ideally 10 to 20 seconds, with a 1 second fade in and out. its a sneak peak of the song before playing. it can add alot to how the user interacts with a map, and draw their attention to your song when they may otherwise not play it.
 
