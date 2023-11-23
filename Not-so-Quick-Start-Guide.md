@@ -18,7 +18,7 @@ Alternatively you can star the level for it to appear at the top of the list nex
 Some settings that may be worth changing are Threading Count in Audio, and Spectrogram settings. Its generally a good idea to set this to 75% of your CPU threads (with atleast 1 thread open for the system and ParEdit itself). **Note:** audio threading count is 2x what it actually reads as. 8 means 16 threads are used.  
 I have 16 threads, so 12 and 6 is generally what I set these two too. If you have a GPU with 8 gigs of vram and 16 gigs of system memory, you can set the spectrogram bins and samples to 512 for each for the best visual quality, and set spectrogram mesh quality to high.
 
-if you want more information on each setting, you can click [here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide)
+if you want more information on each setting, you can [Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide)
 
 ## Setting up your Meta Data
 Once you've created a level, it will be added to the list. Its probably a good idea to star this level, just so you can find it more quickly later.  
