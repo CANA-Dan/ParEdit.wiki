@@ -20,4 +20,4 @@ I have 16 threads, so 12 and 6 is generally what I set these two too. If you hav
 
 if you want more information on each setting, you can [Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide)
 
-[Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Quick-Start-Guide:-Setting-up-your-Metadata) to continue to the next page; how to set up your MetaData
+[Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Quick-Start-Guide:-Setting-up-your-Metadata) to continue to the next page; **how to set up your MetaData**
