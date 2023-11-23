@@ -8,4 +8,4 @@ You can find a more verbose, multi part Guide Here [Getting Started](https://git
 
 You can find information about every setting and how/when to use them [Here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide). It goes over every setting in more detail than the editor provided tooltips.
 
-you can also can find more specialized guides for [Working with Midi](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi#importing-midi), and creating Custom Drumkits. both of these are more specialized wikis, but both extremely helpful for working with the editor in full capacity.
+you can also can find more specialized guides for [Working with Midi](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi), and creating Custom Drumkits. both of these are more specialized wikis, but both extremely helpful for working with the editor in full capacity.
