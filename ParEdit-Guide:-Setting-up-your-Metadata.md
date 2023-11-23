@@ -86,7 +86,7 @@ Pitch and Volume can be used to tune the drum. You can tweak these values here i
 
 Location is generally intended for debugging purposes, but scale can allow you to do some kinda wacky stuff (like make oblong drums, or super tall drums). generally you can ignore these values as they are for debugging purposes more than anything atm.
 
-Midi IDs allows you to remap drums to other midi notes, and this is where you set center/edge midi value (as well as open/closed for hi-hat). The default values follow the midi percussion standard, but this is exposed to the user to allow them to make custom midi mappings for stuff like [Midi Importing](https://github.com/CANA-Dan/ParEdit/wiki/Midi-Importing-Guide)
+Midi IDs allows you to remap drums to other midi notes, and this is where you set center/edge midi value (as well as open/closed for hi-hat). The default values follow the midi percussion standard, but this is exposed to the user to allow them to make custom midi mappings for stuff like [Midi Importing](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi#importing-midi).
 
 Alright, with all that out of the way you should hopefully have your map fully setup and it should look something like this.
 
