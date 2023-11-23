@@ -41,7 +41,7 @@ Songs have quite a few fields, but dont worry its not too overwhelming. heres a 
 ### Audio Files
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/313be1e6-17f0-4b26-b577-7d7887d57717" width=40%>
 
-Paradiddle (and ParEdit for that matter) can support multiple audio tracks. This can be separated drum tracks (stems), or lyric and guitar tracks. Really whatever you want. there are a couple of programs out there to extract stems from audio, but the main one used by other paradiddle mappers is [This one Here, Stemroller](https://www.stemroller.com/). it requires an Nvidia GPU im pretty sure, but its free, and does a pretty decent job of separating audio.
+Paradiddle (and ParEdit for that matter) can support multiple audio tracks. This can be separated drum tracks (stems), or lyric and guitar tracks. Really whatever you want. there are a couple of programs out there to extract stems from audio, but the main one used by other paradiddle mappers is [This one Here, Stemroller](https://www.stemroller.com/), but another good option is [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui).
 
 The best tracks to use with Stemroller are lossless files, so avoid just ripping from youtube and try to source the best quality music you can (BandCamp for example).  
 Another thing to keep in mind with stemroller is it will **tear your audio to shreds**, especially in the high end.  
