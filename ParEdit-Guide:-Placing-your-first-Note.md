@@ -18,3 +18,17 @@ heres a quick overview of the most important controls;
 ***Copy/Paste*** Is Ctrl + C and Ctrl + V respectively.
 
 ***Undo/Redo*** is Ctrl + Z and Ctrl + Shift + Z (or Ctrl + Y for redo if that's what you'd prefer)
+
+All of these keys can be rebound, so if you dont like them you can quickly change them or add a secondary keybind.
+
+## Setting up your BPM
+
+The editor has a couple of ways to work with bpm, but for now we are just going to do the simplest method. Later, in the [Next Wiki Page](https://github.com/CANA-Dan/ParEdit/wiki/ParEdit-Guide:-Working-with-BPM-Changes), we will cover how to work with BPM changes more in depth.
+
+now, first step is to correct your initial BPM.
+Find the first ***distinct*** sound. generally this is a drum beat, but it could also be piano, or synth. really anything thats a clear and sharp sound.
+Click on the left of a whole beat in the place where the red BPM change object appears.  
+While you are holding the left click button, drag the beat line forwards or backwards to the sound.
+when you are happy with the position of the beat line, release your left mouse button to set the BPM position into place.
+
+With this, your beatline should atleast set correctly
