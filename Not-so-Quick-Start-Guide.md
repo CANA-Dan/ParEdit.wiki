@@ -92,10 +92,12 @@ theres a bit of a process when making a kit to use for a map, but generally ther
 
 the first is making the kit and the second is tuning it.
 A very easy way to make a kit (and probably what id recommend if you are inexperienced) is to just import the kit from any map you like, or import a kit that youve made previously.  
-you can do both these operations via the `Import Drum-Kit` button.  
+you can do both these operations via the `Import Drum-Kit` button.
+
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/19233a3e-002e-46fd-9222-31e60f2b1bbe" width=50%>
 
-later as you are mapping, if you hear anything that doesn't exist in the current kit (for example a china), you can add that via the add instrument button. just make sure to set the type of instrument you want.  
+later as you are mapping, if you hear anything that doesn't exist in the current kit (for example a china), you can add that via the add instrument button. just make sure to set the type of instrument you want.
+
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/7abc5f64-6d7d-49e0-a4be-bdd59948c073" width=75%>
 
 once you've added the instrument you want, you can modify its attributes here.  
