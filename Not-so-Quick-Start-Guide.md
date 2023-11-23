@@ -1,9 +1,8 @@
-## Download and Installation
-
+## Initial Startup
+Go and download the editor from the git hub. The editor is prebuilt, so no need to worry about compiling it.
 [Click Here](https://github.com/therandomuser/ParEdit/releases) to go to the latest stable release Release or,  
 [Click Here](https://github.com/CANA-Dan/ParEdit/archive/refs/heads/Beta.zip) to download the latest beta release of the editor. Once you've downloaded the .Zip/.7z file, move it to somewhere you wont forget and unzip it. if you grab the .7z file from release, you'll need to extract it with something like 7zip, WinRAR, or WinZip. Its recommended to also install GitHub desktop (or any other git cloning software). this can allow you to get easier updates, without the need to download the entire install every time you wish to update.
 
-## Initial Startup
 Once you open the editor, the first thing you should see is a popup allowing you to choose a location. The location can be any folder as long as it only contains your custom songs and nothing else, or you can make this folder the official paradiddle song folder which would be located in ‘Documents/Paradiddle/Songs’.  
 If you are on quest, create folder (on your desktop, or documents or something) for levels to go into.
 
@@ -105,8 +104,15 @@ You can set the drum type from here if you want to change it, and you can set th
 
 ID allows you to have multiple drums of the same class in the same map. If you dont have multiple drums, leave it ID 0. if you have 2 or more drums, set the ID higher the less often the drum is used (or the less "core" to the song the drum is). For example, a drum that's used 80% of the time should be set to ID 0, a drum thats used 15% of the time should be ID 1, and a drum used 5% of the time should be ID 2.
 
-Pitch and Volume can be used to tune the drum. You can tweak these values here in the metadata screen, but a much better method is to dune in the map itself or tune in game. [Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets#tuning-drum-sets) to get a more in depth guide on how to tune drums.
+Pitch and Volume can be used to tune the drum. You can tweak these values here in the metadata screen, but a much better method is to tune in the map itself or tune in game. [Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets#tuning-drum-sets) to get a more in depth guide on how to tune drums.
 
 Location is generally intended for debugging purposes, but scale can allow you to do some kinda wacky stuff (like make oblong drums, or super tall drums). generally you can ignore these values as they are for debugging purposes more than anything atm.
 
 Midi IDs allows you to remap drums to other midi notes, and this is where you set center/edge midi value (as well as open/closed for hi-hat). The default values follow the midi percussion standard, but this is exposed to the user to allow them to make custom midi mappings for stuff like [Midi Importing](https://github.com/CANA-Dan/ParEdit/wiki/Midi-Importing-Guide)
+
+Alright, with all that out of the way you should hopefully have your map fully setup and it should look something like this.
+
+<img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/79241971-a34a-4497-88b2-380b16743898" width=75%>
+
+If the Edit Level button is red, read the tool tip to see whats going wrong. fix any issues, and click Edit Level.
+
