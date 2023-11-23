@@ -94,3 +94,4 @@ Alright, with all that out of the way you should hopefully have your map fully s
 
 If the Edit Level button is red, read the tool tip to see whats going wrong. fix any issues, and click Edit Level.
 
+[Click Here](https://github.com/CANA-Dan/ParEdit/wiki/ParEdit-Guide:-Placing-your-first-Note) to continue to the Next Page; Placing your first Note.
