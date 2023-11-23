@@ -91,16 +91,22 @@ If you have a drum track that doesnt fit this order (for example you just have T
 theres a bit of a process when making a kit to use for a map, but generally there are 2 parts to it.
 
 the first is making the kit and the second is tuning it.
-A very easy way to make a kit (and probably what id recommend if you are inexperienced) is to just import the kit from any map you like, or import a kit that youve made previously.  
+A very easy way to make a kit (and probably what id recommend if you are inexperienced) is to just import the kit from any map you like, or import a kit that youve made previously. If you want to make something more special for the map and create the kit from scratch, you can [Click Here.](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets#creating-drum-sets)
 you can do both these operations via the `Import Drum-Kit` button.
 
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/19233a3e-002e-46fd-9222-31e60f2b1bbe" width=50%>
 
-later as you are mapping, if you hear anything that doesn't exist in the current kit (for example a china), you can add that via the add instrument button. just make sure to set the type of instrument you want.
+later as you are mapping, if you hear anything that doesn't exist in the current kit (for example a china), you can add that via the `Add Instrument` button.
 
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/7abc5f64-6d7d-49e0-a4be-bdd59948c073" width=75%>
 
 once you've added the instrument you want, you can modify its attributes here.  
-You can set the drum type from here if you want to change it, and you can set the override. This is essentially a special instrument within its class. it will have a different look and sound than the base instrument.
+You can set the drum type from here if you want to change it, and you can set the override. Only some instruments have overrides (for example snare or Hi-hat). This is essentially a special instrument within its class and it will have a different look and sound than the base instrument.
 
-ID allows you to have multiple drums of the same class in the same map. Ideally you should set the ID to 0 for all the core drums (the ones most mapped to if you want to think of them that way). the further away from what youd consider "core", the higher the ID.
+ID allows you to have multiple drums of the same class in the same map. If you dont have multiple drums, leave it ID 0. if you have 2 or more drums, set the ID higher the less often the drum is used (or the less "core" to the song the drum is). For example, a drum that's used 80% of the time should be set to ID 0, a drum thats used 15% of the time should be ID 1, and a drum used 5% of the time should be ID 2.
+
+Pitch and Volume can be used to tune the drum. You can tweak these values here in the metadata screen, but a much better method is to dune in the map itself or tune in game. [Click Here](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets#tuning-drum-sets) to get a more in depth guide on how to tune drums.
+
+Location is generally intended for debugging purposes, but scale can allow you to do some kinda wacky stuff (like make oblong drums, or super tall drums). generally you can ignore these values as they are for debugging purposes more than anything atm.
+
+Midi IDs allows you to remap drums to other midi notes, and this is where you set center/edge midi value (as well as open/closed for hi-hat). The default values follow the midi percussion standard, but this is exposed to the user to allow them to make custom midi mappings for stuff like [Midi Importing](https://github.com/CANA-Dan/ParEdit/wiki/Midi-Importing-Guide)
