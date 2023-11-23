@@ -1,5 +1,5 @@
 ## Initial Startup
-Go and download the editor from the git hub. The editor is prebuilt, so no need to worry about compiling it.
+Go and download the editor from the git hub. The editor is prebuilt, so no need to worry about compiling it.  
 [Click Here](https://github.com/therandomuser/ParEdit/releases) to go to the latest stable release Release or,  
 [Click Here](https://github.com/CANA-Dan/ParEdit/archive/refs/heads/Beta.zip) to download the latest beta release of the editor. Once you've downloaded the .Zip/.7z file, move it to somewhere you wont forget and unzip it. if you grab the .7z file from release, you'll need to extract it with something like 7zip, WinRAR, or WinZip. Its recommended to also install GitHub desktop (or any other git cloning software). this can allow you to get easier updates, without the need to download the entire install every time you wish to update.
 
