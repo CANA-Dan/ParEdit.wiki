@@ -2,7 +2,7 @@ BPM Changes are a powerful tool in ParEdit and quite a bit of work has been put 
 
 Two of the most useful abilities in ParEdit are the Click + Drag functionality, and the ability to calculate BPM based on how many beats (or sub beats) a bpm section contains.
 
-### Click + Drag
+## Click + Drag
 Click + Drag allows you to essentially "pull" a beat line to any other location on the highway, and all the beat lines in front and behind the specified BeatLine will calculate recalculate their bpm accordingly.
 
 You can do this by holding left Click in the BPM lane to the left of the highway, then dragging it forwards or back some distance to "pop" the BeatLine off its position. once the beat line is freely moving, you can release left click in the position you want and the bpm change will be placed there, with everything around the BPM change adjusting accordingly.
