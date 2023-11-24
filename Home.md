@@ -9,3 +9,5 @@ You can find a more verbose, multi part Guide Here [Getting Started](https://git
 You can find information about every setting and how/when to use them [Here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide). It goes over every setting in more detail than the editor provided tooltips.
 
 you can also can find more specialized guides for [Working with Midi](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi), [Working with BPM Changes](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-BPM-Changes), and [Creating custom Drumsets](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets). these are more specialized wikis, but they are all extremely helpful for working with the editor in full capacity.
+
+You can also go to [This Discord](https://discord.gg/K3kenezp4B) for direct help. Any questions you may have, there's definitely someone knowledgeable to help you with it
