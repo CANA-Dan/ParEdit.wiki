@@ -10,4 +10,4 @@ You can do this by holding left Click in the BPM lane to the left of the highway
 
 If you have the Notes Adjust to BPM quick setting toggled on, all the notes will come along for the ride as well, and will shift around to stay correct with the BeatLines.
 
-<img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/d1427074-b8e1-4359-be9f-10f30868a9a5" width=30%>
+<img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/d1427074-b8e1-4359-be9f-10f30868a9a5" width=50%>
