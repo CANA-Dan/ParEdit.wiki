@@ -23,9 +23,9 @@ All of these keys can be rebound, so if you dont like them you can quickly chang
 
 ## Setting up your BPM
 
-The editor has a couple of ways to work with bpm, but for now we are just going to do the simplest method. Later, in the [Next Wiki Page](https://github.com/CANA-Dan/ParEdit/wiki/ParEdit-Guide:-Working-with-BPM-Changes), we will cover how to work with BPM changes more in depth.
+The editor has a couple of ways to work with bpm, but for now we are just going to do the simplest method. Later, in the [Working with BPM Changes Wiki](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-BPM-Changes), we will cover how to work with BPM changes more in depth.
 
-now, first step is to correct your initial BPM.
+Now, first step is to correct your initial BPM.
 Find the first ***distinct*** sound. generally this is a drum beat, but it could also be piano, or synth. really anything thats a clear and sharp sound.
 Click on the left of a whole beat in the place where the red BPM change object appears.  
 While you are holding the left click button, drag the beat line forwards or backwards to the sound.
@@ -70,4 +70,5 @@ And here are my spectrogram settings
 One thing to keep in mind with the spectrogram is Frequency VS Time. essentially, you cant show both with the highest resolution at the same time; high  Bin counts (1024 or 2048 for example) will give good frequency resolution (especially in the bass frequencies) but will give mediocre time resolution as a consequence. 256 and 128 (or lower) is the direct opposite, with much better time resolution, but mediocre frequency resolution. You should use 512 Bins most of the time, but 1024 works well for spotting kicks and other low frequency sounds (as shown in the picture above).  
 If you want an overview of each spectrogram setting, you can go [Here](https://github.com/CANA-Dan/ParEdit/wiki/Settings-Guide#spectrogram-spectrogram).
 
-With this, you can move onto the next part [Working with BPM Changes](https://github.com/CANA-Dan/ParEdit/wiki/ParEdit-Guide:-Working-with-BPM-Changes), or you can take a look at [Working with Midi](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi) for importing and how to send midi out to paradiddle or a DAW.
+Congrats. With this, you are ready to make your first map. once you are done, post it on [ParaDB](https://paradb.kumo.dev/) and share it to the world!  
+If you want to take a look at some more guides, you can look more into [Working with BPM Changes](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-BPM-Changes), or you can take a look at [Working with Midi](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-Midi) for importing and how to send midi out to paradiddle or a DAW.
