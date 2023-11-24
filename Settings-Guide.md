@@ -157,3 +157,7 @@ This is a unique setting as it goes into the math of the spectrogram a bit. The 
 
 ## Spectrogram Samples
 This is set depending on how many times you wish to sample the spectrogram audio. Its recommended to set this based using the Spectrogram Bins as reference. Use 256 Spectrogram Bins as a reference point, then set this opposite the value you set Spectrogram Bins. 256 Spectrogram Bins means 512 Spectrogram Samples, 512 Spectrogram Bins means 256 Spectrogram Samples, 1024 Spectrogram Bins means 128 Spectrogram Samples.
+
+# Drum Set
+This tab wont be available in the main menu, but when in the editor proper, it is intended to be used in conjunction with the game for "hot reloading" drum sets. You can modify the Pitch and Volume for each instrument here, and every time you do a drum set will be saved for the game to use. When you want to reload the drum set with the new values, select the `ParEdit Kit` in game.
+
