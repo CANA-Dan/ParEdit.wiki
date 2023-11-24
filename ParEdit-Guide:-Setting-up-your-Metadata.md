@@ -1,8 +1,7 @@
-## Setting up your Meta Data
 Once you've created a level, it will be added to the list. Its probably a good idea to star this level, just so you can find it more quickly later.  
 Click Edit, and youll now appear in the metadata screen. there are 4 main sections to this screen; level management, song metadata, audio files, and drum set management.
 
-### Level Management
+## Level Management
 ![image](https://github.com/CANA-Dan/ParEdit/assets/24213630/f915e42d-a79b-4e0f-8f27-ff98d25e7145)
 
 you can create new levels here, duplicate whatever level is currently selected (intended for easier creation of lower difficulties), import a recording made in paradiddle, or delete a difficulty.
@@ -12,7 +11,7 @@ Difficulty deletion must be done with care as this operation is unrecoverable; t
 
 For now, click `Create` or `Edit` on the appropriate difficulty.
 
-### Song Metadata
+## Song Metadata
 
 <img src="https://user-images.githubusercontent.com/24213630/204714771-604e5f76-c652-4d51-938e-ff376e78228c.png" width=35%>
 
@@ -38,7 +37,7 @@ Songs have quite a few fields, but dont worry its not too overwhelming. heres a 
 
 ***Song description*** should be what you want to appear in ParaDB. you can put stuff like html in here if you want custom layout information, colors, or tables.
 
-### Audio Files
+## Audio Files
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/313be1e6-17f0-4b26-b577-7d7887d57717" width=40%>
 
 Paradiddle (and ParEdit for that matter) can support multiple audio tracks. This can be separated drum tracks (stems), or lyric and guitar tracks. Really whatever you want. there are a couple of programs out there to extract stems from audio, but the main one used by other paradiddle mappers is [This one Here, Stemroller](https://www.stemroller.com/), but another good option is [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui).
@@ -64,7 +63,7 @@ If you have a drum track that doesnt fit this order (for example you just have T
 
 ***Audio Tracks*** is all the Tracks that aren't your drum tracks. this can be the entire song (ie, if the song isnt stemmed at all), or it can be lyrics, guitar, bass tracks, ect. you can have a max of 5 tracks in here.
 
-### Drum set Management
+## Drum set Management
 
 theres a bit of a process when making a kit to use for a map, but generally there are 2 parts to it.
 
