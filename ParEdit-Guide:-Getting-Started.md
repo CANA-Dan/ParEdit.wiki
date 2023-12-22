@@ -1,7 +1,7 @@
 ## Initial Startup
-Go and download the editor from the git hub. The editor is prebuilt, so no need to worry about compiling it.  
+Go and download the editor from the git hub. The editor is prebuilt, so no need to worry about compiling it; you directly download the source zip.  
 [Click Here](https://github.com/therandomuser/ParEdit/releases) to go to the latest stable release Release or,  
-[Click Here](https://github.com/CANA-Dan/ParEdit/archive/refs/heads/Beta.zip) to download the latest beta release of the editor. Once you've downloaded the .Zip/.7z file, move it to somewhere you wont forget and unzip it. if you grab the .7z file from release, you'll need to extract it with something like 7zip, WinRAR, or WinZip. Its recommended to also install GitHub desktop (or any other git cloning software). this can allow you to get easier updates, without the need to download the entire install every time you wish to update.
+[Click Here](https://github.com/CANA-Dan/ParEdit/archive/refs/heads/Beta.zip) to download the latest beta release of the editor. Once you've downloaded the .Zip/.7z file, move it to somewhere you wont forget and unzip it. If you can, its recommended to also install GitHub desktop (or any other git cloning software). This can allow you to get easier updates, without the need to download the entire install every time you wish to update.
 
 Once you open the editor, the first thing you should see is a popup allowing you to choose a location. The location can be any folder as long as it only contains your custom songs and nothing else, or you can make this folder the official paradiddle song folder which would be located in ‘Documents/Paradiddle/Songs’.  
 If you are on quest, create folder (on your desktop, or documents or something) for levels to go into.
