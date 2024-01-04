@@ -98,5 +98,8 @@ In here, you'll be able to see all the drums attached to your map. In this case,
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/806a97a5-c7f9-4888-92c6-e817b2eed046" width=49%>
 
 Save and edit level.  
-You are more or less done, but before uploading you need to fix the drumset because the newly added drums are placed in placeholder positions. you can use this guide on drumset replacement for more info.
+You are more or less done, but before uploading you need to fix the drumset because the newly added drums are placed in placeholder positions. you can use [this guide on drumset replacement](https://github.com/CANA-Dan/ParEdit/wiki/Creating-Custom-Drum-sets) for more info.
+
 ## Sending Midi to Paradiddle or a DAW
+
+This is unfinished. the tldr is this; download loop midi and install it. Make a port, then open up ParEdit and paradiddle (or any other virtual drumming software) and set the midi device to be the port you made in loop midi. Make sure the channels are the same on ParEdit and the daw software. In the case of paradiddle, there's a drumset file named `ParEdit Kit` that ParEdit automatically makes for paradiddle, allowing you to get the exact drumset you have in editor.
