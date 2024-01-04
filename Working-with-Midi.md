@@ -61,7 +61,7 @@ This means the notes getting slowly off time isn't super unexpected, even if it 
 Additionally, some files may be transcribed for different versions of songs, so that can exacerbate any errors in timing or patterns.
 
 I used this MIDI file because I knew it wasn't at all accurate to the actual song, both in terms of timing and in terms of mapping, so it's a good showing of how to fix mapping to work with your chosen audio.
-For example, I know this note should match up with this pattern. A very easy way to move the notes around while keeping relative distance from each other is the [click and drag method for BPM changes](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-BPM-Changes#click--drag).
+For example, I know this note should match up with this pattern. A very easy way to move the notes around while keeping relative distance from each other is the [click and drag method for BPM changes](https://github.com/CANA-Dan/ParEdit/wiki/Working-with-BPM-Changes).
 
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/6c65470f-c9b3-4204-8d98-c1c35140f064" width=49%>
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/3ccdedf5-c86e-4dfe-b0d6-971462511ee1" width=49%>
