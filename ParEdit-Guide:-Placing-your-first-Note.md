@@ -27,7 +27,7 @@ The editor has a couple of ways to work with bpm, but for now we are just going 
 
 Now, first step is to correct your initial BPM.
 Find the first ***distinct*** sound. generally this is a drum beat, but it could also be piano, or synth. really anything thats a clear and sharp sound.
-Click on the left of a whole beat in the place where the red BPM change object appears.  
+Click on the right of a whole beat in the place where the red BPM change object appears.  
 While you are holding the left click button, drag the beat line forwards or backwards to the sound.
 
 <img src="https://github.com/CANA-Dan/ParEdit/assets/24213630/23905a85-9046-413b-925d-41f9c4e04db4" width=50%>
